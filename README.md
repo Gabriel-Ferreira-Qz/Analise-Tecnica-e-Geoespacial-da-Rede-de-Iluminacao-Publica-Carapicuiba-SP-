@@ -441,7 +441,7 @@ AVERAGEX(
 
 </details>
 
-### Desenho da Modelagem no Power BI
+### Desenho da Modelagem Dimensional no Power BI
 
 <img src="powerbi/modelagem-dimensional.png" alt="Modelagem Dimensional no Power BI" width="680"/>
 
