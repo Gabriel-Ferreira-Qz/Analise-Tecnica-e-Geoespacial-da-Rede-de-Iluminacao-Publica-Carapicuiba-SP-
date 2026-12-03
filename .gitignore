@@ -1,0 +1,35 @@
+# Dados reais e amostras não anonimizadas
+data/raw/*
+!data/raw/.gitkeep
+!data/README.md
+
+# Arquivos do QGIS e dados geográficos
+*.qgz
+*.qgs
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+
+# Power BI: temporários e cache
+*.pbix.bak
+~$*
+*.pbit.bak
+
+# Credenciais e variáveis de ambiente
+.env
+*.pem
+*.key
+credentials*.json
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
