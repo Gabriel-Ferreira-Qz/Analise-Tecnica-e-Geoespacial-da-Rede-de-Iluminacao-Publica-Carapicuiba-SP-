@@ -47,7 +47,7 @@ A partir da base bruta importada do levantamento cadastral (`bruto_tb_carapicuib
 
 > **Nota de Engenharia de Dados:** No cenário real deste projeto, os dados brutos vieram armazenados integralmente como texto (`TEXT`), com datas contendo carimbos de hora misturados, anos em formatos distintos (`2024`/`24`), datas invertidas entre campo e backoffice (`SLA < 0`) e inconsistências de reatores em luminárias LED. Todo o saneamento foi automatizado em SQL antes da camada visual.
 
-### Scripts SQL de Criação, Carga e Limpeza
+### Scripts SQL de Criação de Tabelas e Inserção de Dados
 
 <details>
 <summary><strong>💻 Ver o códico SQL</strong></summary>
@@ -313,7 +313,7 @@ LEFT JOIN ativos_carapicuiba.tb_circuito AS M
 ## Fase 2: Entendimento do Negócio e Definição de KPIs
 
 ### Contextualização
-O município precisava auditar o parque de iluminação pública levantado em campo por uma empresa parceira terceirizada e validado internamente pelo backoffice, respondendo a dois grandes desafios de gestão:
+A concessionária (Enel) precisava auditar a iluminação pública no município de Carapicuíba, a base foi levantado por uma empresa parceira terceirizada e validado internamente pelo backoffice, respondendo a dois grandes desafios de gestão:
 
 - **Quais problemas a gestão enfrenta?**
   - Falta de visibilidade sobre a real potência instalada cobrada pela concessionária sob regime **avençado** (estimado) versus **medido** (relógio).
@@ -482,7 +482,7 @@ No [QGIS](https://qgis.org/), cruzamos a tabela `tb_analise_final` com as malhas
 
 - **Evolução Espaço-Temporal (Campo × Backoffice):** Série cartográfica em 8 etapas que acompanha o avanço da coleta em campo e o fechamento de 100% da validação interna em todo o perímetro urbano.
 
-<img src="qgis/mapas/12_evolucao_concluida.png" alt="Mapa QGIS - Cobertura 100% Validada" width="680"/>
+<img src="qgis/mapas/07_evolucao_etapa_03.png" alt="Mapa QGIS - Cobertura 100% Validada" width="680"/>
 
 *(Veja todos os 12 mapas comentados e os critérios cartográficos em [`qgis/README.md`](qgis/README.md)).*
 
